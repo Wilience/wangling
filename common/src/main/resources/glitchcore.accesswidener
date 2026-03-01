@@ -1,0 +1,19 @@
+accessWidener v1 named
+
+# Registry ordering
+accessible field net/minecraft/core/registries/BuiltInRegistries LOADERS Ljava/util/Map;
+
+# Packet handling
+accessible method net/minecraft/util/thread/BlockableEventLoop submitAsync (Ljava/lang/Runnable;)Ljava/util/concurrent/CompletableFuture;
+
+# Level renderer events
+accessible field net/minecraft/client/renderer/LevelRenderer ticks I
+
+# Particles
+accessible class net/minecraft/client/particle/ParticleResources$SpriteParticleRegistration
+
+# Blocks
+accessible field net/minecraft/world/item/AxeItem STRIPPABLES Ljava/util/Map;
+mutable field net/minecraft/world/item/AxeItem STRIPPABLES Ljava/util/Map;
+accessible field net/minecraft/world/item/ShovelItem FLATTENABLES Ljava/util/Map;
+mutable field net/minecraft/world/item/ShovelItem FLATTENABLES Ljava/util/Map;
